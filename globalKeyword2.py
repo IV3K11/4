@@ -1,16 +1,18 @@
 greeting = "Hello"
+
 name = "Bob"
 
+def greet(name):
 
-def greet():
     global greeting
     greeting = "Goodbye"
+
     name = "Alice"
+
     message = f"{greeting},{name}!"
     print(message)
 
-
-greet()
+    greet()
 
 print(greeting)
 
